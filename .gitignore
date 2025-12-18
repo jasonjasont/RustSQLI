@@ -1,0 +1,64 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Cargo lock file (include if building a binary)
+# Cargo.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Test results and temporary reports (keep documentation)
+*_scan_results.json
+*_results.json
+test_output.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor backup files
+*.bak
+*.orig
+
+# Rust analyzer cache
+.rust-analyzer/
+
+# Documentation build
+/doc/
+
+# Coverage reports
+/coverage/
+*.profdata
+*.profraw
+
+# Benchmark results
+/benches/target/
+
+# Local configuration (keep test_config.json for examples)
+config.local.*
+
+# Demo and test scripts output  
+demo_output.txt
+test_output.txt

@@ -1,0 +1,54 @@
+{
+  "test_configurations": [
+    {
+      "name": "Basic SQL Injection Test",
+      "url": "http://testphp.vulnweb.com/artists.php?artist=1",
+      "scan_type": "sql",
+      "description": "Test SQL injection on vulnerable artist parameter"
+    },
+    {
+      "name": "Search XSS Test",
+      "url": "http://testphp.vulnweb.com/search.php?test=query",
+      "scan_type": "xss", 
+      "description": "Test XSS on search functionality"
+    },
+    {
+      "name": "Login Page Analysis",
+      "url": "http://example.com/login.php",
+      "scan_type": "all",
+      "description": "Comprehensive scan of login page"
+    },
+    {
+      "name": "API Endpoint Test",
+      "url": "http://httpbin.org/get?param=value",
+      "scan_type": "all",
+      "description": "Test API endpoint for vulnerabilities"
+    }
+  ],
+  "proxy_settings": {
+    "default_proxy": "http://127.0.0.1:8080",
+    "alternative_proxies": [
+      "http://127.0.0.1:8081",
+      "http://127.0.0.1:8082"
+    ]
+  },
+  "payload_categories": {
+    "sql_injection": [
+      "error_based",
+      "boolean_based", 
+      "union_based",
+      "time_based"
+    ],
+    "xss": [
+      "script_injection",
+      "event_handlers",
+      "dom_manipulation",
+      "javascript_urls"
+    ]
+  },
+  "response_analysis": {
+    "status_codes_to_monitor": [200, 401, 403, 500, 502, 503],
+    "content_change_threshold": 0.3,
+    "time_threshold_seconds": 3
+  }
+}
